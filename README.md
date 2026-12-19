@@ -1,8 +1,8 @@
 # Weixi Lin
 
-I’m a master’s student at Northwestern Polytechnical University. I work on distributed training, inference systems, and reinforcement learning.
+I’m a master’s student at Northwestern Polytechnical University. I work on distributed training and inference, with a particular interest in how they come together in reinforcement learning.
 
-Much of that work happens in open source. I’m a [verl-omni committer](https://github.com/verl-project/verl-omni/blob/main/docs/community/governance.md#active-committers) and a member of the [Router Models & Inference Runtime working group](https://vllm-sr.ai/community/work-groups/) in vLLM Semantic Router.
+As a [verl-omni committer](https://github.com/verl-project/verl-omni/blob/main/docs/community/governance.md#active-committers), I work on rollout and reward systems. On the inference side, I’m a member of the [Router Models & Inference Runtime working group](https://vllm-sr.ai/community/work-groups/) in vLLM Semantic Router.
 
 ## Selected merged contributions
 
