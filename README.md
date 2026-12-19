@@ -2,7 +2,7 @@
 
 I’m a master’s student at Northwestern Polytechnical University. I work on distributed training, inference systems, and reinforcement learning.
 
-I’m a [verl-omni committer](https://github.com/verl-project/verl-omni/blob/main/docs/community/governance.md#active-committers) and a member of the [Router Models & Inference Runtime working group](https://vllm-sr.ai/community/work-groups/) in vLLM Semantic Router.
+Much of that work happens in open source. I’m a [verl-omni committer](https://github.com/verl-project/verl-omni/blob/main/docs/community/governance.md#active-committers) and a member of the [Router Models & Inference Runtime working group](https://vllm-sr.ai/community/work-groups/) in vLLM Semantic Router.
 
 ## Selected merged contributions
 
